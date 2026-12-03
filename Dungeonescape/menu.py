@@ -21,7 +21,7 @@ def draw_button(screen, font, text, rect, mouse_pos):
 
 def main_menu(screen, clock):
 
-    title_font = pygame.font.Font(None, 92)
+    title_font = pygame.font.Font(None, 88)
     font = pygame.font.Font(None, 38)
 
     # Four menu buttons
@@ -63,7 +63,7 @@ def main_menu(screen, clock):
 
         screen.fill(DARK)
 
-        title = title_font.render("DUNGEON ESCAPE", True, GOLD)
+        title = title_font.render("DUNGEON TREK : THE DARK CHAMBER", True, GOLD)
         subtitle = font.render(
             "Find the keys. Survive the floors. Escape.",
             True,
@@ -153,7 +153,7 @@ def show_credits(screen, clock):
         "Artwork by:",
         "Jesse Pena",
         "Programming Languages Project",
-        "Dungeon Escape - 2026"
+        "Dungeon Trek - 2026"
     ]
 
     while True:
